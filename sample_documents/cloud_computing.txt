@@ -1,0 +1,24 @@
+Cloud Computing and Distributed Systems
+
+Cloud computing has revolutionized how organizations deploy and scale applications. Major providers include Amazon Web Services (AWS), Microsoft Azure, and Google Cloud Platform.
+
+Service Models:
+- Infrastructure as a Service (IaaS) - Virtual machines, storage, networking
+- Platform as a Service (PaaS) - Development platforms and tools
+- Software as a Service (SaaS) - Complete applications delivered over the web
+
+Key cloud technologies:
+- Containers (Docker) for packaging applications
+- Kubernetes for container orchestration
+- Microservices architecture for scalable systems
+- Serverless computing for event-driven workloads
+
+Distributed systems face unique challenges including network partitions, node failures, and data consistency. The CAP theorem states that distributed systems can only guarantee two of three properties: Consistency, Availability, and Partition tolerance.
+
+Database scaling strategies include:
+- Vertical scaling (bigger machines)
+- Horizontal scaling (more machines)
+- Sharding (partitioning data across nodes)
+- Replication (copying data for redundancy)
+
+Cloud-native development embraces automation, continuous deployment, and infrastructure as code to achieve rapid, reliable software delivery.

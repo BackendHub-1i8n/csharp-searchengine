@@ -1,0 +1,14 @@
+Software Development Best Practices
+
+Clean code is essential for maintaining large software projects. Following SOLID principles helps create maintainable, extensible, and testable code.
+
+The SOLID principles are:
+1. Single Responsibility Principle (SRP) - A class should have only one reason to change
+2. Open/Closed Principle (OCP) - Software entities should be open for extension but closed for modification
+3. Liskov Substitution Principle (LSP) - Derived classes must be substitutable for their base classes
+4. Interface Segregation Principle (ISP) - Clients should not be forced to depend on interfaces they don't use
+5. Dependency Inversion Principle (DIP) - High-level modules should not depend on low-level modules
+
+Design patterns like Factory, Strategy, Observer, and Singleton provide proven solutions to common software design problems. Understanding and applying these patterns leads to more robust and flexible code architectures.
+
+Version control with Git enables collaboration and tracks changes over time. Code reviews, automated testing, and continuous integration are essential practices for professional software development teams.

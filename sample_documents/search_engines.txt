@@ -1,0 +1,24 @@
+How Search Engines Work
+
+Search engines like Google, Bing, and DuckDuckGo use sophisticated algorithms to index and retrieve information from billions of web pages. The core components of a search engine include:
+
+1. Web Crawler (Spider)
+The crawler systematically browses the web, following links to discover new pages. It downloads page content for processing and indexing.
+
+2. Indexer
+The indexer processes crawled pages, extracting text content and building an inverted index. An inverted index maps each word to the list of documents containing it, enabling fast keyword lookups.
+
+3. Query Processor
+When a user enters a search query, the query processor tokenizes and normalizes the input, then looks up matching documents in the inverted index.
+
+4. Ranking Algorithm
+The ranking algorithm scores and sorts matching documents by relevance. Factors include:
+- Term frequency (TF) - How often query terms appear in a document
+- Inverse document frequency (IDF) - How rare terms are across all documents
+- TF-IDF combines these metrics for relevance scoring
+- PageRank evaluates page authority based on incoming links
+
+5. Results Presentation
+Finally, search results are displayed with titles, snippets, and URLs, allowing users to find the most relevant information quickly.
+
+Modern search engines also incorporate machine learning, semantic understanding, and personalization to improve result quality.

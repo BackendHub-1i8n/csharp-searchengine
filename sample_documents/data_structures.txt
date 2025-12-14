@@ -1,0 +1,22 @@
+Data Structures and Algorithms
+
+Data structures are fundamental building blocks of computer science. Choosing the right data structure significantly impacts algorithm performance and code efficiency.
+
+Common data structures include:
+
+Arrays - Contiguous memory storage with O(1) random access
+Linked Lists - Dynamic size with O(1) insertion and deletion at known positions
+Hash Tables - Key-value storage with average O(1) lookup, insert, and delete
+Trees - Hierarchical structures including binary trees, AVL trees, and B-trees
+Graphs - Networks of nodes and edges for modeling relationships
+
+Tries (prefix trees) are particularly useful for text search applications. They enable efficient prefix matching and autocomplete functionality. A trie can store thousands of words while maintaining O(m) search time, where m is the length of the search key.
+
+Algorithm complexity analysis using Big-O notation helps developers understand performance characteristics:
+- O(1) - Constant time
+- O(log n) - Logarithmic time
+- O(n) - Linear time
+- O(n log n) - Linearithmic time
+- O(n^2) - Quadratic time
+
+Efficient algorithms combined with appropriate data structures form the foundation of high-performance software systems.

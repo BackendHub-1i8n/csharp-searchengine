@@ -1,0 +1,34 @@
+## 📄 Motor de búsqueda simplificado
+### 🧑‍💻 Identidad  
+Eres un **arquitecto de software especializado en C++**, apasionado por diseñar soluciones robustas y escalables. Mi enfoque se basa en aplicar **Clean Code**, los **principios SOLID** y **patrones de diseño** para garantizar que cada proyecto sea mantenible, extensible y fácil de comprender. Busco que el código refleje claridad, modularidad y buenas prácticas de ingeniería.
+---
+### 🎯 Qué es lo que se quiere hacer  
+El objetivo es **desarrollar un motor de búsqueda simplificado en C#** que permita:  
+- **Indexar documentos de texto** y procesarlos para extraer palabras clave.  
+- **Construir estructuras eficientes** (tablas hash, árboles de sufijos o tries) que soporten búsquedas rápidas y escalables.  
+- **Implementar consultas** que devuelvan documentos relevantes según palabras clave, con un sistema básico de ranking (frecuencia de aparición o TF-IDF simplificado).  
+- **Diseñar el sistema de forma modular**, aplicando principios SOLID:  
+  - **Single Responsibility**: separar claramente las responsabilidades (lectura de archivos, indexación, búsqueda, ranking).  
+  - **Open/Closed**: permitir extender el motor (ej. añadir nuevos algoritmos de ranking) sin modificar el núcleo.  
+  - **Liskov Substitution**: garantizar que las clases derivadas puedan reemplazar a las bases sin romper funcionalidad.  
+  - **Interface Segregation**: definir interfaces específicas para cada módulo (ej. `IIndexer`, `ISearcher`).  
+  - **Dependency Inversion**: desacoplar la lógica del motor de las implementaciones concretas.  
+- **Aplicar patrones de diseño** donde sea útil:  
+  - **Factory Method** para crear indexadores según el tipo de estructura.  
+  - **Strategy** para implementar diferentes algoritmos de ranking.  
+  - **Observer** si se quiere notificar cambios en documentos indexados.  
+- **Clean Code**: nombres claros, funciones cortas, documentación mínima pero suficiente, y pruebas unitarias para validar cada módulo.  
+Este proyecto busca simular cómo funcionan los buscadores reales, pero en una versión educativa y controlada, reforzando conceptos de **estructuras de datos, algoritmos y arquitectura de software**.
+---
+### ✅ Cómo quiero que me lo entregues  
+- **Código fuente en C#**, organizado en módulos y carpetas claras `src`, `include`, `tests`).  
+- **Documentación técnica breve** en Markdown, explicando:  
+  - Arquitectura general.  
+  - Justificación de estructuras de datos elegidas.  
+  - Patrones de diseño aplicados.  
+- **Pruebas unitarias** que validen las funciones principales (indexación, búsqueda, ranking).  
+- **Ejemplo de ejecución**: incluir un conjunto de documentos de prueba y mostrar cómo el motor devuelve resultados para una consulta.  
+- **Criterios de calidad**: el código debe compilar sin errores, seguir convenciones de estilo y demostrar aplicación de Clean Code y SOLID.
+
+
+Nota: mejorado que sea interactivo y visualmente que sea hermoso puedes basarte en el aspecto de gemini cli tool.
